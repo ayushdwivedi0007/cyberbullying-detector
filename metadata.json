@@ -1,0 +1,44 @@
+{
+  "name": "cyberbullying-detector",
+  "archive": {
+    "fileName": "cyberbullying-detector-main.zip",
+    "rootDirectory": "cyberbullying-detector-main/",
+    "mimeType": "application/zip",
+    "compressedSizeBytes": 4366491,
+    "uncompressedSizeBytes": 12186004,
+    "entryCount": 15
+  },
+  "application": {
+    "entryPoint": "cyberbullying-detector-main/app.py",
+    "notebook": "cyberbullying-detector-main/Cyber Bulling Detection Using Python.ipynb",
+    "vectorizer": "cyberbullying-detector-main/tfidfvectorizer.pkl",
+    "models": [
+      "AdaBoostClassifier.pkl",
+      "BaggingClassifier.pkl",
+      "DecisionTreeClassifier.pkl",
+      "LinearSVC.pkl",
+      "LinearSVCTuned.pkl",
+      "LogisticRegression.pkl",
+      "MultinomialNB.pkl",
+      "SGDClassifier.pkl"
+    ]
+  },
+  "dataAndConfig": [
+    {
+      "path": "cyberbullying-detector-main/dataset.csv",
+      "type": "dataset",
+      "sizeBytes": 4912607
+    },
+    {
+      "path": "cyberbullying-detector-main/stopwords.txt",
+      "type": "stopwords",
+      "sizeBytes": 6242
+    },
+    {
+      "path": "cyberbullying-detector-main/requirements.txt",
+      "type": "dependencies",
+      "sizeBytes": 55
+    }
+  ],
+  "description": "Machine learning cyberbullying detection project with a TF-IDF vectorizer, multiple serialized scikit-learn classifiers, a training notebook, dataset, stopwords list, and app entry point."
+}
